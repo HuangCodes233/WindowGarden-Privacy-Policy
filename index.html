@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Window Garden</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1b1b1b;
+    --fg-muted: #6b6b6b;
+    --bg: #fdfaf4;
+    --accent: #6a8f6b;
+    --code-bg: #efe9dc;
+    --border: #e5dfd2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #ececec;
+      --fg-muted: #a3a3a3;
+      --bg: #1c1a17;
+      --accent: #a8c7a8;
+      --code-bg: #2a2722;
+      --border: #3a352d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.65;
+    margin: 0;
+    padding: 48px 24px 96px;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 2em;
+    margin-bottom: 0.1em;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.25em;
+    margin-top: 2.2em;
+    margin-bottom: 0.4em;
+    color: var(--accent);
+  }
+  .subtitle {
+    color: var(--fg-muted);
+    margin: 0 0 2em;
+    font-size: 0.95em;
+  }
+  p, li { font-size: 1em; }
+  ul { padding-left: 1.3em; }
+  code, pre {
+    font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+    font-size: 0.92em;
+  }
+  code {
+    background: var(--code-bg);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--code-bg);
+    padding: 14px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+  }
+  pre code {
+    background: transparent;
+    padding: 0;
+  }
+  a { color: var(--accent); }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 3em 0;
+  }
+  footer {
+    color: var(--fg-muted);
+    font-size: 0.85em;
+    text-align: center;
+    margin-top: 3em;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="subtitle">Window Garden · Last updated 2026-04-13</p>
+
+<p>Window Garden is designed to do its job without knowing anything about you.</p>
+
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> Window Garden does not collect, transmit, or share any personal data. The app does not contact any servers, does not include analytics or crash-reporting SDKs, and does not have a user account system.</p>
+
+<h2>What we store locally</h2>
+<p>To track your focus sessions and plant state between launches, Window Garden writes a JSON file into its sandboxed container:</p>
+<pre><code>~/Library/Containers/com.huangchang.WindowGarden/Data/Library/Application Support/WindowGarden/garden-state.json</code></pre>
+<p>This file contains:</p>
+<ul>
+  <li>Completed and partial focus session records (start/end timestamps, minutes focused, dew awarded)</li>
+  <li>Your plant's current growth stage, health tier, and dew total</li>
+  <li>Daily aggregate statistics (last 45 days)</li>
+  <li>The active session snapshot if one is running</li>
+</ul>
+<p>Your preferences (focus/break duration, notifications enabled, wilt sensitivity, etc.) are stored inside the same sandbox container under the <code>com.huangchang.WindowGarden</code> domain.</p>
+<p>Nothing else leaves your Mac.</p>
+
+<h2>Permissions we request</h2>
+<ul>
+  <li><strong>Notifications</strong> — used only to alert you when a focus block or break ends. Optional; can be disabled in Settings.</li>
+  <li><strong>Launch at login</strong> — optional, off by default. Uses Apple's <code>ServiceManagement</code> framework; no background daemons are installed.</li>
+</ul>
+
+<h2>Third parties</h2>
+<p>Window Garden has no third-party dependencies and uses no external services.</p>
+
+<h2>Deleting your data</h2>
+<p>Quit Window Garden, then delete the app's sandbox container:</p>
+<pre><code>~/Library/Containers/com.huangchang.WindowGarden/</code></pre>
+
+<h2>Changes to this policy</h2>
+<p>If this policy ever changes, the update will be announced in the app's release notes and the <em>Last updated</em> date above will be bumped.</p>
+
+<h2>Contact</h2>
+<p>For questions, open an issue on the <a href="https://github.com/HuangCodes233/WindowGarden/issues">project's GitHub repository</a>.</p>
+
+<hr>
+<footer>
+  © 2026 huangchang · Window Garden
+</footer>
+
+</main>
+</body>
+</html>
